@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 13 Lesson 1 - Media embedding</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <!-- Hero image: above the fold, so NO loading="lazy" here -->
+  <picture>
+    <source type="image/webp" srcset="images/hero-1600.webp">
+    <img src="images/hero-1600.jpg" width="1600" height="600"
+         alt="Wide orange and purple banner for the media practice page">
+  </picture>
+  <h1>Images, audio and video</h1>
+</header>
+
+<main>
+
+  <section>
+    <h2>1. Basic image with alt, width and height</h2>
+    <p>width and height let the browser reserve space, so nothing jumps when the image arrives.</p>
+    <img src="images/ocean-800.jpg" width="800" height="600" loading="lazy"
+         alt="Blue-to-turquoise gradient with the word Ocean">
+  </section>
+
+  <section>
+    <h2>2. srcset and sizes (same picture, several sizes)</h2>
+    <img src="images/ocean-800.jpg"
+         srcset="images/ocean-400.jpg 400w,
+                 images/ocean-800.jpg 800w,
+                 images/ocean-1200.jpg 1200w"
+         sizes="(max-width: 600px) 100vw, 800px"
+         width="800" height="600" loading="lazy"
+         alt="Blue-to-turquoise gradient with the word Ocean">
+    <p class="note">Open DevTools, Network tab, and resize the window. Reload and see which file the browser picks.</p>
+  </section>
+
+  <section>
+    <h2>3. picture with a format fallback (WebP, then JPEG)</h2>
+    <picture>
+      <source type="image/webp"
+              srcset="images/ocean-400.webp 400w, images/ocean-800.webp 800w, images/ocean-1200.webp 1200w"
+              sizes="(max-width: 600px) 100vw, 800px">
+      <img src="images/ocean-800.jpg"
+           srcset="images/ocean-400.jpg 400w, images/ocean-800.jpg 800w, images/ocean-1200.jpg 1200w"
+           sizes="(max-width: 600px) 100vw, 800px"
+           width="800" height="600" loading="lazy"
+           alt="Blue-to-turquoise gradient with the word Ocean">
+    </picture>
+  </section>
+
+  <section>
+    <h2>4. picture for art direction (different crop)</h2>
+    <p>Narrow screens get a square crop, wider screens get the wide crop.</p>
+    <picture>
+      <source media="(max-width: 600px)" srcset="images/forest-square.jpg" width="600" height="600">
+      <img src="images/forest-wide.jpg" width="1000" height="400" loading="lazy"
+           alt="Green gradient labelled Forest">
+    </picture>
+  </section>
+
+  <section>
+    <h2>5. Decorative image uses alt=""</h2>
+    <img src="images/divider.png" width="300" height="20" alt="" loading="lazy">
+    <p>This grey bar is only decoration. An empty alt makes screen readers skip it. The attribute must still be there.</p>
+  </section>
+
+  <section>
+    <h2>6. Video with controls, sources, poster, captions and fallback</h2>
+    <video controls width="640" height="360" preload="metadata"
+           poster="images/video-poster.jpg">
+      <source src="media/clip.webm" type="video/webm">
+      <source src="media/clip.mp4" type="video/mp4">
+      <track kind="captions" src="media/captions.vtt" srclang="en" label="English" default>
+      <p>Your browser cannot play this video. <a href="media/clip.mp4">Download the clip (MP4)</a>.</p>
+    </video>
+    <p class="note">No autoplay. If a video ever autoplays it must be muted.</p>
+  </section>
+
+  <section>
+    <h2>7. Audio with fallback and transcript</h2>
+    <audio controls>
+      <source src="media/tones.mp3" type="audio/mpeg">
+      <source src="media/tones.wav" type="audio/wav">
+      <p>Your browser cannot play audio. <a href="media/tones.mp3">Download the file</a>.</p>
+    </audio>
+    <details>
+      <summary>Transcript</summary>
+      <p>A low tone plays for one and a half seconds, then a higher tone plays for another one and a half seconds.</p>
+    </details>
+  </section>
+
+</main>
+</body>
+</html>
