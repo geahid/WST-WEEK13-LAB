@@ -1,0 +1,5 @@
+/* Bootstrap now handles the grid, spacing, background and image sizing.
+   Only a font choice is left from my own stylesheet. */
+body {
+  font-family: Arial, sans-serif;
+}

@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.shape-circle { fill: steelblue; transition: fill 0.3s; }
+.shape-rect   { fill: tomato;    transition: fill 0.3s; }
+text          { fill: #222;      transition: fill 0.3s; }
+
+#logo:hover .shape-circle { fill: seagreen; }
+#logo:hover .shape-rect   { fill: orange; }
+#logo:hover text          { fill: purple; }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery (Bootstrap)</title>
+  <link rel="stylesheet" href="vendor/bootstrap-5.3.3.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <h1 class="text-center mb-4">Colour Gallery</h1>
+
+    <div class="row g-3">
+      <div class="col-12 col-md-6 col-lg-4">
+        <figure class="bg-white p-2 rounded m-0">
+          <img class="img-fluid" src="images/sunrise-800.jpg"
+               srcset="images/sunrise-400.jpg 400w, images/sunrise-800.jpg 800w"
+               sizes="(max-width: 768px) 100vw, 33vw"
+               width="800" height="600" loading="lazy"
+               alt="Orange-to-yellow gradient labelled sunrise">
+          <figcaption class="text-center pt-2">Sunrise</figcaption>
+        </figure>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <figure class="bg-white p-2 rounded m-0">
+          <img class="img-fluid" src="images/ocean-800.jpg"
+               srcset="images/ocean-400.jpg 400w, images/ocean-800.jpg 800w"
+               sizes="(max-width: 768px) 100vw, 33vw"
+               width="800" height="600" loading="lazy"
+               alt="Deep blue to turquoise gradient labelled ocean">
+          <figcaption class="text-center pt-2">Ocean</figcaption>
+        </figure>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <figure class="bg-white p-2 rounded m-0">
+          <img class="img-fluid" src="images/forest-800.jpg" width="800" height="600" loading="lazy"
+               alt="Dark green to light green gradient labelled forest">
+          <figcaption class="text-center pt-2">Forest</figcaption>
+        </figure>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <figure class="bg-white p-2 rounded m-0">
+          <img class="img-fluid" src="images/desert-800.jpg" width="800" height="600" loading="lazy"
+               alt="Sandy brown gradient labelled desert">
+          <figcaption class="text-center pt-2">Desert</figcaption>
+        </figure>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <figure class="bg-white p-2 rounded m-0">
+          <img class="img-fluid" src="images/night-800.jpg" width="800" height="600" loading="lazy"
+               alt="Dark navy to purple gradient labelled night">
+          <figcaption class="text-center pt-2">Night</figcaption>
+        </figure>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <figure class="bg-white p-2 rounded m-0">
+          <img class="img-fluid" src="images/meadow-800.jpg" width="800" height="600" loading="lazy"
+               alt="Green to yellow gradient labelled meadow">
+          <figcaption class="text-center pt-2">Meadow</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap-5.3.3.bundle.min.js"></script>
+</body>
+</html>

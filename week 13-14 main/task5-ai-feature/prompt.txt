@@ -1,0 +1,23 @@
+I'm building a plain HTML/CSS/JavaScript page (no frameworks, no build tools,
+ES5/ES6 vanilla JS, tested in current Chrome). It is an image gallery.
+
+Here is my real markup:
+
+<div class="gallery">
+  <figure>
+    <img src="images/sunrise-800.jpg" alt="...">
+    <figcaption>Sunrise</figcaption>
+  </figure>
+  ... (6 figures: Sunrise, Ocean, Forest, Desert, Night, Meadow)
+</div>
+
+Task: add a text box that filters the figures by their figcaption text as the
+user types.
+
+Constraints:
+- Vanilla JS only, in a separate filter.js file
+- Case-insensitive
+- Show a "No pictures match" message when nothing is left
+- Do not change the existing CSS classes
+- Synthetic data only
+- Keep it short and readable, I need to explain every line
